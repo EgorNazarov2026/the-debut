@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="«Дебют» Джесси Айзенберга (2026): критика, темы, съёмки и 36 цитат с Letterboxd в оригинале и русском переводе." />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f4f2" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#161514" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="The Debut" />
+<link rel="apple-touch-icon" href="./icon-180.png" />
+<link rel="icon" type="image/png" href="./icon-192.png" />
+<title>The Debut — досье фильма</title>
+<style>
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+  body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+</style>
+<style>
+  :root{
+    --bg:#f4f4f2; --surface:#ffffff; --surface2:#ececea;
+    --ink:#1c1b19; --muted:#5d5a55; --line:#d8d5cf;
+    --accent:#8c1d24; --accent-ink:#ffffff; --accent-soft:#f3e2e2;
+    --gold:#8a6a1f;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#161514; --surface:#201e1c; --surface2:#2a2724;
+      --ink:#ece8e1; --muted:#aaa39a; --line:#3a3631;
+      --accent:#d96a70; --accent-ink:#1c0f10; --accent-soft:#372224;
+      --gold:#d3b06a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55}
+  a{color:var(--accent)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px 64px}
+
+  /* Шапка досье */
+  .head{padding:34px 0 20px;border-bottom:3px double var(--line)}
+  .head .kicker{color:var(--accent);font-weight:700;font-size:14px;margin:0 0 6px}
+  .head h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,5vw,42px);line-height:1.12;margin:0 0 10px;font-weight:700}
+  .head .lede{max-width:760px;margin:0;color:var(--muted);font-size:18px}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:22px 0 4px}
+  .facts div{background:var(--surface);padding:12px 14px}
+  .facts dt{font-size:13px;color:var(--muted);margin:0}
+  .facts dd{margin:2px 0 0;font-weight:700;font-size:16px;line-height:1.3}
+  @media (max-width:720px){ .facts{grid-template-columns:1fr 1fr} }
+
+  /* Вкладки */
+  .tabs{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;flex-wrap:wrap;gap:6px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .tabs button{font:inherit;font-size:15.5px;font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 16px;min-height:38px}
+  .tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .tabs button:focus-visible, .filters button:focus-visible, a:focus-visible, input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  section.panel{padding-top:26px}
+  section.panel[hidden]{display:none}
+  h2{font-family:Georgia,"Times New Roman",serif;font-size:26px;line-height:1.2;margin:30px 0 10px}
+  section.panel > h2:first-child{margin-top:0}
+  h3{font-size:18px;margin:24px 0 6px}
+  p{margin:0 0 12px;max-width:820px}
+  ul,ol{max-width:820px;margin:0 0 14px;padding-left:22px}
+  li{margin-bottom:8px}
+  .note{color:var(--muted);font-size:15px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media (max-width:760px){ .cols{grid-template-columns:1fr} }
+
+  /* Оценки */
+  .scores{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 8px}
+  @media (max-width:760px){ .scores{grid-template-columns:1fr 1fr} }
+  .score{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .score .num{font-family:Georgia,"Times New Roman",serif;font-size:30px;font-weight:700;line-height:1.05}
+  .score .what{color:var(--muted);font-size:14px;margin-top:4px;line-height:1.35}
+
+  /* Цитаты в тексте */
+  blockquote{margin:16px 0;padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:10px;max-width:820px}
+  blockquote .orig{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:18.5px;line-height:1.4;margin:0 0 6px}
+  blockquote .tr{margin:0 0 8px}
+  blockquote cite{font-style:normal;font-size:14.5px;color:var(--muted)}
+  blockquote cite a{display:inline-block;padding:4px 0}
+
+  /* Цитаты Letterboxd */
+  .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 6px}
+  .tools .search{flex:1 1 260px}
+  .tools label{display:block;font-size:13.5px;color:var(--muted);margin-bottom:4px}
+  .tools input{width:100%;font:inherit;font-size:16px;padding:9px 12px;min-height:42px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
+  .filters{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+  .filters button{font:inherit;font-size:15px;font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;min-height:38px}
+  .filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .count{color:var(--muted);font-size:15px;margin:8px 0 14px}
+  .quotes{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+  @media (max-width:760px){ .quotes{grid-template-columns:1fr} }
+  .q{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px 10px}
+  .q .tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:9px}
+  .q .tag{font-size:12.5px;font-weight:700;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 9px}
+  .q .orig{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:19px;line-height:1.38;margin:0 0 7px}
+  .q .tr{margin:0 0 6px}
+  .q .remark{color:var(--muted);font-size:14.5px;margin:0 0 6px}
+  .q .meta{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;border-top:1px solid var(--line);padding-top:6px;font-size:14.5px;color:var(--muted)}
+  .q .meta .author{font-weight:700;color:var(--ink)}
+  .q .meta .stars{color:var(--gold);letter-spacing:1px}
+  .q .meta a{margin-left:auto;display:inline-block;padding:7px 2px;font-weight:700;text-decoration:none}
+  .q .meta a:hover{text-decoration:underline}
+  .empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:22px;text-align:center;color:var(--muted)}
+  .empty button{font:inherit;font-weight:700;cursor:pointer;margin-top:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:999px;padding:7px 16px;min-height:38px}
+
+  /* Источники */
+  .sources{list-style:none;padding:0;max-width:820px}
+  .sources li{border-bottom:1px solid var(--line);margin:0}
+  .sources a{display:block;padding:11px 2px;text-decoration:none;font-weight:700;min-height:40px}
+  .sources a:hover{text-decoration:underline}
+  .sources .about{display:block;font-weight:400;color:var(--muted);font-size:14.5px}
+</style>
+
+<style>
+  /* Телефонное приложение: нижняя навигация, крупные цели, один экран за раз */
+  body{padding-bottom:calc(88px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)))}
+  .wrap{max-width:860px;padding:0 18px 36px}
+  .head{padding-top:calc(26px + env(safe-area-inset-top, 0px))}
+  .head[hidden]{display:none}
+  #install-app[hidden]{display:none}
+  section.panel{padding-top:calc(22px + env(safe-area-inset-top, 0px))}
+  .head + .tabs + section.panel{padding-top:22px}
+
+  .tabs{position:fixed;top:auto;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:repeat(6,1fr);gap:2px;
+    background:var(--surface);border-top:1px solid var(--line);border-bottom:0;
+    padding:6px 4px calc(6px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)))}
+  .tabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+    border:0;background:transparent;color:var(--muted);border-radius:12px;padding:7px 1px 5px;min-height:58px;
+    font-size:11.5px;font-weight:700;line-height:1.1;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .tabs button svg{width:23px;height:23px;flex:none}
+  .tabs button[aria-selected="true"]{background:var(--accent-soft);color:var(--accent);border:0}
+  @media (max-width:380px){ .tabs button{font-size:10.5px} }
+  @media (min-width:760px){
+    .tabs{left:50%;right:auto;transform:translateX(-50%);width:min(680px,calc(100% - 32px));bottom:16px;
+      border:1px solid var(--line);border-radius:20px;padding:6px;box-shadow:0 12px 34px rgba(0,0,0,.16)}
+    .tabs button{font-size:12.5px}
+  }
+
+  /* Сенсорные цели */
+  .filters button{min-height:44px;padding:8px 16px}
+  .tools input{min-height:50px;font-size:16px;border-radius:12px}
+  .q .meta a{padding:11px 6px}
+  .sources a{min-height:52px;padding:13px 2px}
+  blockquote cite a{padding:8px 0}
+  .empty button{min-height:44px}
+
+  .install-jump{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font:inherit;font-size:15.5px;font-weight:700;
+    cursor:pointer;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:999px;
+    padding:9px 18px;min-height:46px}
+  .install-jump svg{width:19px;height:19px}
+  .install-jump:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  .install{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px 8px;max-width:820px}
+  .install h3{margin-top:18px}
+  .install ol{padding-left:24px}
+  .install li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="head">
+    <p class="kicker">Досье фильма · 2026</p>
+    <h1>«Дебют» Джесси Айзенберга: критика, темы, съёмки и цитаты зрителей</h1>
+    <p class="lede">Комедия о домохозяйке из Нью-Джерси, которая получает крошечную роль в любительском мюзикле и относится к ней как к делу жизни. Ниже — что пишет американская критика, что обсуждают блогеры, как фильм снимали и самые яркие ревью с Letterboxd в оригинале и переводе.</p>
+    <dl class="facts">
+      <div><dt>Режиссёр и сценарий</dt><dd>Джесси Айзенберг</dd></div>
+      <div><dt>В главных ролях</dt><dd>Джулианна Мур, Пол Джаматти</dd></div>
+      <div><dt>Прокат в США</dt><dd>11 декабря — ограниченный, 25 декабря — широкий</dd></div>
+      <div><dt>В России</dt><dd>«Дебют», с 24 декабря 2026 года</dd></div>
+    </dl>
+    <button type="button" class="install-jump" id="install-jump"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Установить приложение</button>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Экраны приложения">
+    <button role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" data-tab="overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4"/></svg><span>Обзор</span></button>
+    <button role="tab" id="tab-criticism" aria-controls="panel-criticism" aria-selected="false" data-tab="criticism"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><span>Критика</span></button>
+    <button role="tab" id="tab-themes" aria-controls="panel-themes" aria-selected="false" data-tab="themes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Темы</span></button>
+    <button role="tab" id="tab-making" aria-controls="panel-making" aria-selected="false" data-tab="making"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5h18V19a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 19z"/><path d="M3.6 9.5L4.8 4.6a1.5 1.5 0 0 1 1.8-1.1l13.6 2.9a1.5 1.5 0 0 1 1.2 1.8l-.5 2.3"/><path d="M8.5 4.2l2.4 4.6M14 5.4l2.4 4.4"/></svg><span>Создание</span></button>
+    <button role="tab" id="tab-quotes" aria-controls="panel-quotes" aria-selected="false" data-tab="quotes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span>Цитаты</span></button>
+    <button role="tab" id="tab-sources" aria-controls="panel-sources" aria-selected="false" data-tab="sources"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12A1.5 1.5 0 0 1 19.5 5v15.5H7.5A3 3 0 0 1 4.5 17.5v-12A2 2 0 0 1 6 3.5z"/><path d="M4.5 17.5A3 3 0 0 1 7.5 15h12"/></svg><span>Источники</span></button>
+  </nav>
+
+  <!-- ОБЗОР -->
+  <section class="panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+    <h2>Что это за фильм</h2>
+    <p>Третий режиссёрский фильм Джесси Айзенберга, оригинальный сценарий без литературного первоисточника. Мюзикл <i>Nosy Neighbors</i> («Любопытные соседи»), который ставят герои, Айзенберг придумал и написал специально для картины, включая песни. Рабочее название было <i>No One Cares</i> («Никому нет дела») — под ним фильм и снимали.</p>
+    <p>Студиям Айзенберг продавал идею одной фразой:</p>
+    <blockquote>
+      <p class="orig" lang="en">“What would happen if a woman gets a part in a dumb musical and treats it like ‘Raging Bull’?”</p>
+      <p class="tr">«Что будет, если женщина получит роль в дурацком мюзикле и отнесётся к ней как к “Бешеному быку”?»</p>
+      <cite>Джесси Айзенберг — <a href="https://awardswatch.com/interview-how-jesse-eisenberg-told-his-own-story-through-the-eyes-of-julianne-moore-in-the-debut-and-celebrates-the-birth-of-an-artist/" target="_blank" rel="noopener">интервью AwardsWatch</a></cite>
+    </blockquote>
+    <p>Отсюда и двойная природа картины, о которой спорит критика: это одновременно комедия о любительском театре и история одержимости. Сравнения в американской прессе идут не только с «В ожидании Гаффмана», но и с «Чёрным лебедем», «Одержимостью», «Премьерой» Кассаветиса и «Королём комедии».</p>
+
+    <h2>Сюжет кратко</h2>
+    <p class="note">С финалом — если не хотите знать развязку, пропустите этот раздел.</p>
+    <p>Фильм начинается с того, что Мона Фридман, застенчивая домохозяйка из Нью-Джерси, видит объявление о прослушивании в местный театр и, почти не веря в себя, приходит пробоваться в мюзикл <i>Nosy Neighbors</i> («Любопытные соседи»). Сначала её не берут, но когда местная легенда Серена Черри бросает маленькую роль управдома мисс Даниэль, Мону срочно зовут на замену.</p>
+    <p>Режиссёр Джерри жёстким упражнением вскрывает в ней подавленный гнев и боль, после чего Мона перестаёт играть роль и начинает жить ею: переезжает в дешёвый отель, чинит трубы, спорит о каждой реплике и постепенно воюет уже не только с Джерри, но и со всей труппой. В ночь премьеры она всё же произносит свои реплики, добавляет собственные штрихи, падает на сцене от истощения и получает овацию.</p>
+    <p>В короткой коде она живёт одна в маленьком доме и спокойно приходит на новое прослушивание к Джерри — уже не как невидимая женщина, а как человек, знающий себе цену.</p>
+
+    <h2>Что здесь неочевидно</h2>
+    <ul>
+      <li>Триумф героини происходит не в финале, а примерно в середине: Мона учится играть, а потом становится тираном. Привычная схема вдохновляющей истории ломается.</li>
+      <li>Джерри задуман как грубый наставник, но на тестовых показах зрители называли его хорошим учителем и милым человеком. Айзенберг связывает это с игрой Джаматти, в которой за грубостью всегда видна сломанность.</li>
+      <li>Дом Моны и дешёвый отель выглядят искусственно, почти как декорации, а репетиционный зал — как единственное настоящее место. Реальность для неё находится не в обычной жизни, а в театре.</li>
+      <li>Победа Моны не в том, что она всех затмила: конечная точка фильма — научиться быть частью ансамбля, а не его центром.</li>
+    </ul>
+    <blockquote>
+      <p class="orig" lang="en">“She finds more truth, and her whole self, through fiction.”</p>
+      <p class="tr">«Она находит больше правды и всю себя целиком через вымысел».</p>
+      <cite>Джесси Айзенберг — <a href="https://thefilmstage.com/jesse-eisenberg-on-the-debut-outcasts-and-finding-truth-through-fiction/" target="_blank" rel="noopener">интервью The Film Stage</a></cite>
+    </blockquote>
+
+    <h2 id="install">Установка приложения</h2>
+    <div class="install">
+      <p>Это отдельное веб-приложение <b>The Debut</b>. После первого открытия по HTTPS его оболочка, текст и иконки сохраняются на устройстве, поэтому досье открывается и без интернета. Внешние ссылки на источники и Letterboxd по-прежнему требуют соединения.</p>
+      <p><button type="button" class="install-jump" id="install-app" hidden>Установить The Debut</button></p>
+      <p class="note" id="install-status" role="status"></p>
+      <h3>Android, Chrome</h3>
+      <ol>
+        <li>Откройте адрес приложения в Chrome.</li>
+        <li>Нажмите кнопку выше, если она появилась, либо откройте меню с тремя точками.</li>
+        <li>Выберите «Установить приложение» и подтвердите.</li>
+      </ol>
+      <h3>iPhone, Safari</h3>
+      <ol>
+        <li>Откройте адрес приложения в Safari.</li>
+        <li>Нажмите «Поделиться», затем «На экран „Домой“».</li>
+        <li>Если Safari показывает переключатель открытия как веб-приложения, включите его и нажмите «Добавить».</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- КРИТИКА -->
+  <section class="panel" id="panel-criticism" role="tabpanel" aria-labelledby="tab-criticism" hidden>
+    <h2>Оценки</h2>
+    <p>Фильм вышел в ограниченный прокат США 11 декабря, широкий старт назначен на 25 декабря, поэтому цифры ещё двигаются. Данные ниже — по состоянию на середину декабря 2026 года.</p>
+    <div class="scores">
+      <div class="score"><div class="num">≈80/100</div><div class="what">Metacritic, критики; отрицательных рецензий в выборке нет</div></div>
+      <div class="score"><div class="num">7,7/10</div><div class="what">Metacritic, пользовательская оценка</div></div>
+      <div class="score"><div class="num">90–91%</div><div class="what">Rotten Tomatoes, критики</div></div>
+      <div class="score"><div class="num">$538 867</div><div class="what">старт в пяти кинотеатрах — $107 773 на экран, лучшая средняя выручка ограниченного проката в 2026 году по версии отраслевой прессы</div></div>
+    </div>
+    <p class="note">То есть это не тихий фестивальный успех, а уже заметное событие наградного сезона, хотя широкая публика за пределами Нью-Йорка и Лос-Анджелеса фильм на тот момент почти не видела.</p>
+
+    <h2>Что хвалят почти все</h2>
+    <p>Главный предмет восторга — Джулианна Мур: критики пишут не «хорошая роль», а роль на уровне карьеры и вероятного «Оскара». Второй постоянный объект похвалы — Пол Джаматти: его Джерри не карикатурный тиран, а человек, в котором жестокость, зависть, усталость и нежность существуют одновременно. Третья тема — редкое сочетание смешного и печального. Отдельно отмечают песни самого Айзенберга и то, что вымышленный мюзикл не сделан нарочно ужасным: он достаточно хорош, чтобы понять, почему герои относятся к нему всерьёз.</p>
+    <blockquote>
+      <p class="orig" lang="en">“one of the funniest movies of 2026 and also one of the saddest”</p>
+      <p class="tr">«один из самых смешных фильмов 2026 года и одновременно один из самых печальных»</p>
+      <cite>ScreenCrush — <a href="https://screencrush.com/the-debut-movie-review/" target="_blank" rel="noopener">рецензия</a></cite>
+    </blockquote>
+    <blockquote>
+      <p class="orig" lang="en">“a reminder that actors need to be a little crazy”</p>
+      <p class="tr">«напоминание о том, что актёрам необходимо быть немного безумными»</p>
+      <cite>RogerEbert.com — <a href="https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026" target="_blank" rel="noopener">рецензия</a></cite>
+    </blockquote>
+    <blockquote>
+      <p class="orig" lang="en">“one of the best actresses alive”</p>
+      <p class="tr">«одна из лучших ныне живущих актрис» — о Джулианне Мур</p>
+      <cite>AwardsWatch — <a href="https://awardswatch.com/interview-how-jesse-eisenberg-told-his-own-story-through-the-eyes-of-julianne-moore-in-the-debut-and-celebrates-the-birth-of-an-artist/" target="_blank" rel="noopener">материал о фильме</a></cite>
+    </blockquote>
+
+    <h2>Где критики спорят</h2>
+    <p>Спор идёт не о Мур, а о тоне и финале. The Hollywood Reporter считает, что фильм не вполне уверен, что именно хочет сказать о саморазрушительном стремлении к художественному совершенству. IndieWire пишет, что картина немного спотыкается, перескакивая от смеха к чему-то более глубокому. The Daily Beast резче: так и не находит подходящий тон. Претензии к финалу повторяются: после разрушительного поведения Моны последствия наступают слишком мягко, а развязка кажется резкой.</p>
+    <p>Главная линия раскола: часть рецензентов видит в фильме нежность к любителям, другая — снисходительность голливудского автора к людям, которые никогда не попадут на большую сцену.</p>
+    <blockquote>
+      <p class="orig" lang="en">“the jokes always remaining more smug than actually weird”</p>
+      <p class="tr">«шутки остаются скорее самодовольными, чем по-настоящему странными»</p>
+      <cite>The Film Stage — <a href="https://thefilmstage.com/tiff-review-jesse-eisenbergs-the-debut-takes-a-smug-immersion-into-community-theater/" target="_blank" rel="noopener">рецензия с TIFF</a></cite>
+    </blockquote>
+    <blockquote>
+      <p class="orig" lang="en">“millionaire movie stars sneering at low-rent community theater”</p>
+      <p class="tr">«кинозвёзды-миллионеры, презрительно усмехающиеся над дешёвым любительским театром»</p>
+      <cite>The Film Stage — <a href="https://thefilmstage.com/tiff-review-jesse-eisenbergs-the-debut-takes-a-smug-immersion-into-community-theater/" target="_blank" rel="noopener">рецензия с TIFF</a></cite>
+    </blockquote>
+
+    <h2>Зрители</h2>
+    <p>У зрителей доминируют три реакции: смех с аплодисментами посреди фильма, разговоры о втором «Оскаре» Мур и узнавание себя людьми из театральной среды. Мона уже становится мемным и кэмповым образом, а не только драматической героиней:</p>
+    <blockquote>
+      <p class="orig" lang="en">“next halloween i will be dressing as julianne moore with her unlit cigarette”</p>
+      <p class="tr">«на следующий Хэллоуин я наряжусь Джулианной Мур с её незажжённой сигаретой»</p>
+      <cite>пользователь Metacritic — <a href="https://www.metacritic.com/movie/the-debut-2026/" target="_blank" rel="noopener">страница фильма</a></cite>
+    </blockquote>
+    <p>Обратная реакция тоже есть: для части аудитории эскалация безумия — не удовольствие, а потеря контроля над историей. Аудитория делится примерно по той же линии, что и критика.</p>
+  </section>
+
+  <!-- ТЕМЫ -->
+  <section class="panel" id="panel-themes" role="tabpanel" aria-labelledby="tab-themes" hidden>
+    <h2>Чаще всего обсуждают</h2>
+    <ol>
+      <li><b>Мур и «Оскар».</b> Почти каждый обзор начинается с неё: плохая актриса, одержимая и настоящая исполнительница в одном лице.</li>
+      <li><b>Невидимость и найденная семья.</b> Женщину не замечает семья, но замечает труппа; театр становится первым местом, где на неё смотрят.</li>
+      <li><b>Метод-актёрство и его цена.</b> Где преданность искусству переходит в эгоизм и сколько мы готовы прощать во имя художественных амбиций.</li>
+      <li><b>Любовное письмо или насмешка.</b> Главный спор: фильм обожает любительский театр или снисходительно смеётся над ним.</li>
+      <li><b>Автобиографичность Айзенберга.</b> Мона как семилетний Айзенберг 1990 года — тревожный ребёнок, нашедший своих людей в любительском театре; плюс образ матери, работавшей клоуном на детских праздниках. Фильм меряют через «Одержимость», «Чёрного лебедя», «В ожидании Гаффмана» и эпизод «Симпсонов» про Мардж.</li>
+      <li><b>Джерри и финал про ансамбль.</b> Тиран он или учитель; и то, что триумф Моны не сольный — ей приходится научиться быть частью труппы.</li>
+    </ol>
+
+    <h2>Редко или почти не замечают</h2>
+    <h3>Класс</h3>
+    <p>Мона из обеспеченного пригорода «примеряет» бедность управдомши и ночлежки. Sight and Sound пишет о среде, от которой её раньше защищали:</p>
+    <blockquote>
+      <p class="orig" lang="en">“unquestioned class-privileges”</p>
+      <p class="tr">«бесспорные классовые привилегии»</p>
+      <cite>Sight and Sound — <a href="https://letterboxd.com/sightsoundmag/film/the-debut-2026/" target="_blank" rel="noopener">ревью на Letterboxd</a></cite>
+    </blockquote>
+    <p>Там же мисс Даниэль названа отчасти закодированной как лесбиянка. Почти никто эту линию не развивает.</p>
+
+    <h3>Возраст и гендер как социальная проблема</h3>
+    <p>Provoked Magazine спорит с самим фильмом и связывает невидимость с возрастным гендерным умалением, а не только с воображением героини:</p>
+    <blockquote>
+      <p class="orig" lang="en">“we laugh at her, not with her”</p>
+      <p class="tr">«мы смеёмся над ней, а не вместе с ней»</p>
+      <cite>Provoked Magazine — <a href="https://provokedmagazine.com/the-debut-julianne-moore-midlife-women/" target="_blank" rel="noopener">статья о фильме</a></cite>
+    </blockquote>
+
+    <h3>Остальные редкие ракурсы</h3>
+    <ul>
+      <li><b>Психическое здоровье без романтизации.</b> Большинство пишет «безумие» как метафору; клинический взгляд редок, хотя психиатр в TIFF-рубрике хвалит дугу от эмоционального отключения через срыв к прорыву.</li>
+      <li><b>Еврейская ассимиляция.</b> Фамилия Фридман при церковном хоре в детстве замечена в основном еврейскими изданиями.</li>
+      <li><b>Экономика любительского театра.</b> Неоплачиваемый труд, волонтёры, угроза закрытия Brook Arts Center и вопрос, не превратит ли платформа LocalStages grassroots-театр в товар TodayTix. Об этом пишут театральные блоги, а не кинообзорщики.</li>
+      <li><b>Форма.</b> Искусственность дома против «настоящего» театра, сирковская мелодрама и линчевские тени ночного города отмечены единицами, хотя это ключ к визуальному языку.</li>
+    </ul>
+    <blockquote>
+      <p class="orig" lang="en">“very Jewishly named, if you will”</p>
+      <p class="tr">«очень по-еврейски названная, если угодно» — о Моне Фридман, воспитанной, похоже, не в еврейской традиции</p>
+      <cite>Kveller — <a href="https://www.kveller.com/julianne-moore-plays-mona-friedman-in-jesse-eisenbergs-new-film/" target="_blank" rel="noopener">статья о фильме</a></cite>
+    </blockquote>
+
+    <h2>Самый удачный ракурс для обзора</h2>
+    <p>Не «вдохновляющая история позднего расцвета» — это уже написали все. Сильнее ракурс <b>«кто имеет право быть увиденным и за чей счёт»</b>: начать с одной реплики про аренду, затем вести три линии — Мона хочет внимания, Джерри завидует её страсти, труппа платит за её пробуждение, — и закончить проверкой фильма реальностью: благотворительным показом в Brook Arts Center и LocalStages. Так обзор соединит игру Мур, спор о снисходительности, класс и экономику театра, а не повторит пресс-релиз A24.</p>
+  </section>
+
+  <!-- СОЗДАНИЕ -->
+  <section class="panel" id="panel-making" role="tabpanel" aria-labelledby="tab-making" hidden>
+    <h2>Замысел</h2>
+    <p>Толчком стала не абстрактная тема, а голос Мур в последний день съёмок их первого совместного фильма: в её жеманной интонации Айзенберг услышал самого себя в детстве — тревожного ребёнка, который хотел всем угодить. Мур до этого сказала, что после «Дорогого Эвана Хансена» хочет ещё петь, хочет комедию и не хочет играть очередную страдающую мать. Первые страницы он писал ночами в Польше во время съёмок «Настоящей боли».</p>
+    <p>Мур не знала, что сценарий пишется именно для неё, а прочитав, позвонила и сказала, что ей очень страшно; он решил, что это вежливый отказ. Джаматти отреагировал противоположно — в духе «я не знаю, что это такое, но мне нравится». Мур, по её словам, сразу зациклилась на Джаматти как на единственно возможном Джерри.</p>
+
+    <h2>Финансирование: фильм, от которого отказались студии</h2>
+    <p>По словам Айзенберга, все крупные студии проект отклонили, потому что боялись, что Мона будет выглядеть плохой матерью: она ненадолго бросает детей студенческого возраста и переезжает в ночлежку. Фильм сделали Topic Studios и Fruit Tree Эммы Стоун, Дейва Маккери и Али Хертинг; A24 подключилась как дистрибьютор ещё до начала съёмок, что для независимого кино редкая уверенность в проекте.</p>
+    <p>О проекте объявили в ноябре 2024 года. Основной ансамбль — Холли Бейли, Бернадette Питерс, Бонни Миллиган, Колтон Райан, Лилли Купер, Маулик Панчоли и Хавана Роуз Лю — присоединился в апреле 2025-го, одновременно со стартом производства. С бюджетом источники расходятся: в одном интервью Айзенберг называет около 10 миллионов долларов, местные издания Нью-Джерси пишут о 15 миллионах расходов в штате и налоговом кредите 5,3 миллиона. Это разные методики подсчёта, а не обязательно противоречие.</p>
+
+    <h2>Кастинг и люди</h2>
+    <p>Кастинг-директор Дуглас Айбел, десятилетиями руководивший нью-йоркским Vineyard Theatre, знал Айзенберга ещё подростком, когда тот играл в мюзикле в его театре; ансамбль он сознательно собирал из бродвейских ветеранов. Мур и Айзенберг в реальной жизни соседи по Нью-Йорку: она присылала ему ссылки на квартиры и ходила с ним и его женой на просмотры.</p>
+    <blockquote>
+      <p class="orig" lang="en">“We live catty-corner to each other.”</p>
+      <p class="tr">«Мы живём наискосок друг от друга».</p>
+      <cite>Джесси Айзенберг — <a href="https://people.com/jesse-eisenberg-julianne-moore-dish-on-their-surprising-friendship-exclusive-12367315" target="_blank" rel="noopener">People</a></cite>
+    </blockquote>
+
+    <h2>Съёмки в Brook Arts Center</h2>
+    <p>Снимали в Нью-Джерси весной 2025 года: по местным данным, 30 дней в апреле–мае плюс два дня досъёмок в феврале 2026-го; People округляет основной период до примерно 29 дней. Главной площадкой стал Brook Arts Center в Баунд-Бруке, театр 1927 года эпохи водевиля, в двадцати минутах от Ист-Брансуика, где вырос Айзенберг. Сначала он хотел снимать в Villagers Theatre в Сомерсете, где сам занимался в детстве, но театр был занят постановкой «Питера Пэна».</p>
+    <blockquote>
+      <p class="orig" lang="en">“We used every inch of this place.”</p>
+      <p class="tr">«Мы использовали каждый дюйм этого места».</p>
+      <cite>о Brook Arts Center — <a href="https://celluloidjunkie.com/wire/a24-partners-with-new-jerseys-historic-community-theater-brook-arts-center-to-present-the-debut/" target="_blank" rel="noopener">Celluloid Junkie</a></cite>
+    </blockquote>
+    <ul>
+      <li>Квартира Джерри — проекционная будка, и табличка о проекционной в кадре настоящая. Лобби играло репетиционный зал и комнату ожидания, подвал — гримёрки и костюмерную.</li>
+      <li>Винтажная билетная касса у входа — не реквизит студии, а проект бойскаута Бобби Миллса и отряда 35 из Спотсвуда, сделанный для театра ещё до фильма.</li>
+      <li>Съёмки держали в секрете: театр смог рассказать о своём участии только после выхода трейлера в июне 2026 года.</li>
+      <li>Другие локации — улицы Баунд-Брука, мэрия Патерсона, магазин Fairchilds Market в Роузленде и дом Моны в Морристауне, кухня которого напомнила Айзенбергу родительскую.</li>
+      <li>Зимой на досъёмках в театре было так холодно, что продюсер Али Хертинг шутила, не забыли ли заплатить за отопление. Айзенберг сидел у монитора в накладных усах, поджав ногу к груди для тепла.</li>
+    </ul>
+
+    <h2>Что происходило на площадке</h2>
+    <p>Самое удивительное — скорость. Первые два съёмочных дня с большими ансамблевыми музыкальными номерами сняли за один день, потому что актёры были готовы с первого дубля. Центральный восьмистраничный монолог Моны Айзенберг написал, по его словам, за семь минут. Мур он заранее пообещал телесуфлёр за головой Джаматти; в день съёмки она отказалась от суфлёра и сыграла всё наизусть. Сцену сняли за одно утро, примерно за три часа. Монтажёр потом говорил, что плакал на каждом дубле, а первая тестовая аудитория в торговом центре Нью-Джерси хохотала и аплодировала — режиссёр сначала решил, что провалился.</p>
+    <p>Единственный случай за карьеру, когда Айзенберг забыл реплику на камеру, произошёл именно здесь: Мур в парике после сожжённых волос и в украденном из отеля комбинезоне пела ему песню про унитаз, он засмотрелся и пропустил свою фразу.</p>
+
+    <h2>Музыка</h2>
+    <p>Айзенберг лет двадцать писал театральные песни втайне и стеснялся показывать (в отдельных интервью он называет срок 25 лет, точная цифра плавает). Он присылал музыкальной команде демо, где сам пел под пианино. Аранжировщики — Билл Шерман и Киан Маккарти, музыкальный супервайзер Стив Гизицки («Ла-Ла Ленд», «Маэстро»). Хореограф — Энди Бланкенбюлер из «Гамильтона»; фамилия Джерри — прямая дань уважения ему.</p>
+    <p>Оригинальных песен семь, музыкальных номеров в фильме тринадцать с репризами; каст-альбом вышел 11 декабря, сингл Мур — 4 декабря. Главная песня <i>This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)</i> («Этот город меня пережевал, но не выплюнул») написана как ответ Сондхайму; в начале фильма её поёт Бернадette Питерс, задавая вокальную планку, до которой Мона будет расти. Питерс согласилась сниматься, параллельно играя на Бродвее.</p>
+    <p>Партитуру вне мюзикла писал Эмиль Моссери: он разобрал темы песен Айзенберга на части, чтобы они плавали у Моны в голове, как навязчивая мелодия одержимости. Мур занималась с вокальным коучем Мэттом Фарнсвортом и пела вживую в комнате, полной профессиональных бродвейских певцов. На вопрос, споёт ли она на церемонии «Оскара», Мур ответила, что скорее проглотит собственный язык, и предложила вместо себя Питерс или Бейли.</p>
+
+    <h2>Костюмы, декорации, камера</h2>
+    <p>Художник по костюмам Стейси Баттат одела Мону в начале как «преппи-маму из карпула»: шербетные кардиганы, блузки с воротником Питер Пэн, клетчатые юбки в стиле школьницы. Дальше образ ломается: красные комбинезоны, тяжёлый пояс с инструментами, грязный рабочий костюм. После сожжённых по сценарию волос Мур сама предложила тёмную короткую стрижку как оммаж Лайзе Миннелли, Чите Ривере и Патти Люпон.</p>
+    <p>Художник-постановщик Энн Росс вела Мону от стерильного пригородного дома к грязному мотелю с вывесками ночлежки 1920-х и получила за фильм награду Hamilton Behind the Camera. Оператор Дрю Дэниелс, снимавший «Анору», работал на 35-мм плёнку при тесном бюджете, использовал жёсткий сценический свет как есть, а камеру часто вёл от субъективного состояния Моны, а не из зала.</p>
+    <blockquote>
+      <p class="orig" lang="en">“I wanted the movie to feel like it was made in 1990.”</p>
+      <p class="tr">«Я хотел, чтобы фильм ощущался снятым в 1990 году» — включая намеренную «домашнюю» небрежность картинки.</p>
+      <cite>Джесси Айзенберг — <a href="https://awardswatch.com/interview-how-jesse-eisenberg-told-his-own-story-through-the-eyes-of-julianne-moore-in-the-debut-and-celebrates-the-birth-of-an-artist/" target="_blank" rel="noopener">интервью AwardsWatch</a></cite>
+    </blockquote>
+
+    <h2>Продвижение и LocalStages</h2>
+    <p>A24 продаёт фильм не как артхаусную драму, а как комедийное событие и историю Мур. Первый трейлер вышел в июне 2026 года, второй и новый постер — в ноябре, после фестивального триумфа в Теллурайде и Торонто. Отдельный акцент — наградная кампания песни: A24 продвигает номер Мур на «Оскар» за лучшую оригинальную песню.</p>
+    <ul>
+      <li><b>LocalStages.</b> Айзенберг с A24 и TodayTix запустил бесплатный сайт поиска любительских театров по всей Америке: на старте 6 480 спектаклей из 2 583 коллективов в более чем 1 600 городах, без Бродвея и гастрольных шоу.</li>
+      <li><b>Возвращение домой.</b> 3 декабря фильм показали в Brook Arts Center: благотворительный показ с Айзенбергом, билеты по 50 и 100 долларов, все сборы на реставрацию театра к его столетию.</li>
+      <li><b>Сюрприз в Angelika.</b> В день открытия Мур и Айзенберг без предупреждения пришли на сеансы в Angelika Film Center в Нью-Йорке и вышли к зрителям после фильма; ролик стал главным социальным моментом уикенда.</li>
+    </ul>
+
+    <h2>Скандалы и сложности: что реально есть</h2>
+    <p>Проверены Page Six, TMZ, Daily Mail, соцсети и отраслевая пресса: достоверных сообщений о конфликтах на площадке, жалобах, исках или папарацци-скандалах вокруг самих съёмок нет. Реальные сложности были производственные: отказ студий, занятый первый театр, холод на досъёмках, работающий театр с собственным расписанием и страх Мур перед пением. Спор вокруг фильма — эстетический: часть критиков обвиняет его в жестокости и снисходительности к любителям.</p>
+    <p>Единственный таблоидный скандал случился рядом с промо, но не на съёмках: в интервью The New York Times Айзенберг назвал неназванного бывшего партнёра по раннему фильму полным хвастуном-пустышкой, знаменитым по всем неправильным причинам. Интернет неделю гадал, кто это; чаще всего называли Ричарда Гира по фильму <i>The Hunting Party</i>, но это чистая спекуляция — имя не названо, и к составу «Дебюта» история отношения не имеет.</p>
+    <blockquote>
+      <p class="orig" lang="en">“a complete and utter blowhard”</p>
+      <p class="tr">«полный и абсолютный хвастун-пустышка»</p>
+      <cite>Джесси Айзенберг о неназванном бывшем партнёре по фильму — <a href="https://pagesix.com/2026/12/06/celebrity-news/jesse-eisenberg-blasts-working-with-blowhard-co-star-famous-for-all-the-wrong-reasons/" target="_blank" rel="noopener">Page Six</a></cite>
+    </blockquote>
+  </section>
+
+  <!-- ЦИТАТЫ -->
+  <section class="panel" id="panel-quotes" role="tabpanel" aria-labelledby="tab-quotes" hidden>
+    <h2>Цитаты с Letterboxd</h2>
+    <p>Прочитано около 130 ревью — популярные и свежие. Здесь 36 самых ярких замечаний: каждая цитата в оригинале и сразу с русским переводом, с автором, оценкой, если она была, и ссылкой на ревью. Главный повторяющийся мем выборки — вариации на тему аренды: реплика Моны стала для Letterboxd тем же, чем для «Одержимости» стал вопрос о темпе.</p>
+
+    <div class="tools">
+      <div class="search">
+        <label for="qsearch">Поиск по цитате, переводу или автору</label>
+        <input id="qsearch" type="search" placeholder="Например: rent, аренда, Whiplash, Мур…" autocomplete="off">
+      </div>
+    </div>
+    <div class="filters" role="group" aria-label="Фильтр цитат">
+      <button type="button" data-filter="all" aria-pressed="true">Все</button>
+      <button type="button" data-filter="funny" aria-pressed="false">Смешные</button>
+      <button type="button" data-filter="critical" aria-pressed="false">Саркастичные / критические</button>
+      <button type="button" data-filter="exact" aria-pressed="false">Точные</button>
+    </div>
+    <p class="count" id="qcount" aria-live="polite"></p>
+    <div class="quotes" id="qlist"></div>
+    <div class="empty" id="qempty" hidden>
+      <p style="margin:0">По этому запросу цитат нет.</p>
+      <button type="button" id="qreset">Сбросить поиск и фильтр</button>
+    </div>
+  </section>
+
+  <!-- ИСТОЧНИКИ -->
+  <section class="panel" id="panel-sources" role="tabpanel" aria-labelledby="tab-sources" hidden>
+    <h2>Источники</h2>
+    <p class="note">Ссылки на каждое ревью Letterboxd стоят прямо в карточках цитат. Ниже — остальная пресса и базы оценок.</p>
+
+    <h3>Критика и оценки</h3>
+    <ul class="sources">
+      <li><a href="https://www.metacritic.com/movie/the-debut-2026/" target="_blank" rel="noopener">Metacritic<span class="about">оценки критиков и зрителей</span></a></li>
+      <li><a href="https://www.rottentomatoes.com/m/the_debut_2026" target="_blank" rel="noopener">Rotten Tomatoes<span class="about">рейтинг критиков</span></a></li>
+      <li><a href="https://www.rogerebert.com/reviews/the-debut-julianne-moore-jesse-eisenberg-paul-giamatti-a24-film-review-2026" target="_blank" rel="noopener">RogerEbert.com<span class="about">рецензия</span></a></li>
+      <li><a href="https://screencrush.com/the-debut-movie-review/" target="_blank" rel="noopener">ScreenCrush<span class="about">рецензия</span></a></li>
+      <li><a href="https://thefilmstage.com/tiff-review-jesse-eisenbergs-the-debut-takes-a-smug-immersion-into-community-theater/" target="_blank" rel="noopener">The Film Stage<span class="about">критическая рецензия с TIFF: спор о снисходительности</span></a></li>
+      <li><a href="https://thefilmstage.com/jesse-eisenberg-on-the-debut-outcasts-and-finding-truth-through-fiction/" target="_blank" rel="noopener">The Film Stage, интервью<span class="about">Айзенберг об аутсайдерах и правде через вымысел</span></a></li>
+      <li><a href="https://guides.justwatch.com/us/the-debut-ending-explained" target="_blank" rel="noopener">JustWatch<span class="about">разбор финала</span></a></li>
+      <li><a href="https://ew.com/zero-ad-birth-of-christ-box-office-the-hunger-games-loses-power-12376598" target="_blank" rel="noopener">Entertainment Weekly<span class="about">сборы ограниченного проката</span></a></li>
+    </ul>
+
+    <h3>Темы и ракурсы</h3>
+    <ul class="sources">
+      <li><a href="https://letterboxd.com/matthewlb/film/the-debut-2026/" target="_blank" rel="noopener">Letterboxd — Matthew L. Brady<span class="about">развёрнутое зрительское ревью</span></a></li>
+      <li><a href="https://letterboxd.com/sightsoundmag/film/the-debut-2026/" target="_blank" rel="noopener">Sight and Sound на Letterboxd<span class="about">класс и привилегии Моны</span></a></li>
+      <li><a href="https://provokedmagazine.com/the-debut-julianne-moore-midlife-women/" target="_blank" rel="noopener">Provoked Magazine<span class="about">возраст, гендер и «мы смеёмся над ней»</span></a></li>
+      <li><a href="https://www.kveller.com/julianne-moore-plays-mona-friedman-in-jesse-eisenbergs-new-film/" target="_blank" rel="noopener">Kveller<span class="about">Мона Фридман и еврейская ассимиляция</span></a></li>
+      <li><a href="https://www.americantheatre.org/2026/12/07/jesse-eisenberg-a24-and-todaytix-launch-localstages/" target="_blank" rel="noopener">American Theatre<span class="about">LocalStages и экономика любительского театра</span></a></li>
+    </ul>
+
+    <h3>Создание, съёмки, продвижение</h3>
+    <ul class="sources">
+      <li><a href="https://awardswatch.com/interview-how-jesse-eisenberg-told-his-own-story-through-the-eyes-of-julianne-moore-in-the-debut-and-celebrates-the-birth-of-an-artist/" target="_blank" rel="noopener">AwardsWatch<span class="about">интервью с Айзенбергом: замысел, студии, плёнка</span></a></li>
+      <li><a href="https://ew.com/jesse-eisenberg-julianne-moore-break-down-epic-the-debut-monologue-12365453" target="_blank" rel="noopener">Entertainment Weekly<span class="about">разбор восьмистраничного монолога Моны</span></a></li>
+      <li><a href="https://dancemagazine.com/the-debut-andy-blankenbuehler/" target="_blank" rel="noopener">Dance Magazine<span class="about">хореограф Энди Бланкенбюлер</span></a></li>
+      <li><a href="https://www.fastcompany.com/91654985/local-theater-shows-a24-todaytix-platform-spans-1600-cities" target="_blank" rel="noopener">Fast Company<span class="about">LocalStages: цифры платформы</span></a></li>
+      <li><a href="https://people.com/jesse-eisenberg-julianne-moore-dish-on-their-surprising-friendship-exclusive-12367315" target="_blank" rel="noopener">People<span class="about">дружба и соседство Мур и Айзенберга</span></a></li>
+      <li><a href="https://pagesix.com/2026/12/06/celebrity-news/jesse-eisenberg-blasts-working-with-blowhard-co-star-famous-for-all-the-wrong-reasons/" target="_blank" rel="noopener">Page Six<span class="about">история про «хвастуна» рядом с промо</span></a></li>
+      <li><a href="https://celluloidjunkie.com/wire/a24-partners-with-new-jerseys-historic-community-theater-brook-arts-center-to-present-the-debut/" target="_blank" rel="noopener">Celluloid Junkie<span class="about">Brook Arts Center и благотворительный показ</span></a></li>
+      <li><a href="https://www.backstage.com/magazine/article/the-debut-casting-director-interview-douglas-aibel-80807/" target="_blank" rel="noopener">Backstage<span class="about">кастинг-директор Дуглас Айбел</span></a></li>
+    </ul>
+  </section>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Вкладки */
+  var tabButtons = Array.prototype.slice.call(document.querySelectorAll(".tabs button"));
+  var head = document.querySelector(".head");
+  function activate(name, scroll){
+    var known = tabButtons.some(function(b){ return b.getAttribute("data-tab") === name; });
+    if (!known) name = "overview";
+    tabButtons.forEach(function(b){
+      var on = b.getAttribute("data-tab") === name;
+      b.setAttribute("aria-selected", on ? "true" : "false");
+      document.getElementById("panel-" + b.getAttribute("data-tab")).hidden = !on;
+    });
+    head.hidden = name !== "overview";
+    try { history.replaceState(null, "", "#" + name); } catch (e) {}
+    if (scroll !== false) window.scrollTo(0, 0);
+  }
+  tabButtons.forEach(function(b){
+    b.addEventListener("click", function(){ activate(b.getAttribute("data-tab")); });
+  });
+  document.getElementById("install-jump").addEventListener("click", function(){
+    document.getElementById("install").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  activate((location.hash || "").replace("#", "") || "overview", false);
+
+  /* Цитаты Letterboxd: оригинал, перевод, автор, оценка, ссылка, категории */
+  var LABELS = { funny: "Смешная", critical: "Саркастичная / критическая", exact: "Точная" };
+  var QUOTES = [
+    {o:"Letterboxd needs to make the heart bigger for this one.", t:"Letterboxd нужно сделать сердечко побольше для этого фильма.", a:"Sean Fennessey", s:"", u:"https://letterboxd.com/seanfennessey/film/the-debut-2026/", c:["funny"]},
+    {o:"the movies were invented so that Julianne Moore could swear and cry in them at the same time.", t:"Кино изобрели для того, чтобы Джулианна Мур могла в нём одновременно ругаться матом и плакать.", a:"davidehrlich", s:"★★★★", u:"https://letterboxd.com/davidehrlich/film/the-debut-2026/", c:["funny","exact"]},
+    {o:"finding a hobby you love will save your life", t:"Найти любимое хобби — значит спасти себе жизнь.", a:"Ella Kemp", s:"★★★★★", u:"https://letterboxd.com/ellakemp/film/the-debut-2026/1/", c:["exact"]},
+    {o:"Could really go for an unlit cigarette right now", t:"Сейчас бы очень зашла незажжённая сигарета.", a:"Jasmine", s:"★★★★★", u:"https://letterboxd.com/cinecultured/film/the-debut-2026/", c:["funny"]},
+    {o:"A heartwarming reminder that behind every polite neighbor is a chaotic theater kid waiting to snap", t:"Тёплое напоминание: за каждой вежливой соседкой скрывается хаотичный театральный ребёнок, готовый сорваться.", a:"Esha", s:"★★★★", u:"https://letterboxd.com/eshabasak/film/the-debut-2026/", c:["funny","exact"]},
+    {o:"closer to a Tim Robinson sketch than I was anticipating (positive)", t:"Ближе к скетчу Тима Робинсона, чем я ожидал (это комплимент).", a:"Reece", s:"★★★★", u:"https://letterboxd.com/rfeldman9/film/the-debut-2026/", c:["funny","exact"]},
+    {o:"whiplash for theater kids", t:"«Одержимость» для театральных детей.", a:"mak", s:"★★★★½", u:"https://letterboxd.com/ttotoro/film/the-debut-2026/", c:["funny","exact"]},
+    {o:"jesse eisenberg directed this like his rent was due (very very positive)", t:"Джесси Айзенберг снял это так, будто ему срочно надо платить за аренду (очень, очень позитивно).", a:"cinemonika", s:"★★★★½", u:"https://letterboxd.com/cinemonika/film/the-debut-2026/", c:["funny"]},
+    {o:"god forbid women do method acting", t:"Не дай бог женщинам заняться метод-актёрством.", a:"jer", s:"★★★★★", u:"https://letterboxd.com/swjerr/film/the-debut-2026/", c:["funny"]},
+    {o:"rent was due but the invoice was in the mail <3", t:"Аренду надо было платить, но счёт ещё шёл по почте <3.", a:"cerys", s:"★★★★★", u:"https://letterboxd.com/ceryslovesfilm/film/the-debut-2026/", c:["funny"]},
+    {o:"Thunderous mid-movie Julianne Moore applause break.", t:"Громовая пауза посреди фильма на аплодисменты Джулианне Мур.", a:"Katey Rich", s:"★★★★½", u:"https://letterboxd.com/kateyrich/film/the-debut-2026/", c:["exact"]},
+    {o:"Reminded me painfully of when I lost my small part in a musical where I had to hand someone a smoking pipe.", t:"Болезненно напомнило, как я потерял маленькую роль в мюзикле, где должен был подавать кому-то дымящуюся трубку.", a:"Kylo", s:"★★★★½", u:"https://letterboxd.com/kyloz/film/the-debut-2026/", c:["funny","exact"]},
+    {o:"Jesse’s brand of neuroticism blends so well with Julianne’s ability to convey it", t:"Фирменный невротизм Джесси прекрасно сочетается со способностью Джулианны его передавать.", a:"Amanda", s:"", u:"https://letterboxd.com/amandathejedi/film/the-debut-2026/", c:["exact"]},
+    {o:"Particularly a fan of how the tinges of absurdism veer into the biblical.", t:"Особенно нравится, как оттенки абсурдизма сворачивают в библейское.", a:"claira", s:"★★★★½", u:"https://letterboxd.com/clairacurtis/film/the-debut-2026/1/", c:["exact"]},
+    {o:"can we make a new category called Best Paul Giamatti where we give Paul Giamatti an Oscar every time he’s in a movie", t:"Можно создать новую категорию «Лучший Пол Джаматти» и давать Полу Джаматти «Оскар» каждый раз, когда он снимается в кино?", a:"Fred", s:"★★★★", u:"https://letterboxd.com/fredasquith/film/the-debut-2026/", c:["funny"]},
+    {o:"MONA WERE YOU RUSHING OR DRAGGING", t:"МОНА, ТЫ СПЕШИЛА ИЛИ ОТСТАВАЛА?", a:"timtamtitus", s:"★★★★½", u:"https://letterboxd.com/timtamtitus/film/the-debut-2026/", c:["funny"], n:"Отсылка к «Одержимости» (Whiplash)."},
+    {o:"sorry i was acting weird i was thinking about julianne moore in the debut (2026)", t:"извини, что вёл себя странно, я думал о Джулианне Мур в «Дебюте» (2026).", a:"jules", s:"★★★★½", u:"https://letterboxd.com/simpforoldermen/film/the-debut-2026/", c:["funny"]},
+    {o:"Fossil Fools son, Nosy Neighbors daughter.", t:"Сын «Ископаемых дураков», дочь «Любопытных соседей».", a:"Louis Peitzman", s:"★★★★½", u:"https://letterboxd.com/louispeitzman/film/the-debut-2026/", c:["funny","exact"]},
+    {o:"julianne moore’s muthafucking rent was due", t:"Джулианне Мур, мать её, надо было платить за аренду.", a:"hmusilli", s:"★★★★½", u:"https://letterboxd.com/hmusilli/film/the-debut-2026/", c:["funny"]},
+    {o:"100% Mona is a Virgo!!!!!", t:"Мона на сто процентов Дева!!!!!", a:"erine", s:"★★★★", u:"https://letterboxd.com/erinechp/film/the-debut-2026/", c:["funny"]},
+    {o:"Halfway through watching I realized this is just Friendship but instead of Tim Robinson it’s Julianne Moore.", t:"На середине понял: это просто «Дружба», только вместо Тима Робинсона Джулианна Мур.", a:"Jacob Becker", s:"★★★★", u:"https://letterboxd.com/g0nkdroid/film/the-debut-2026/", c:["funny","exact"]},
+    {o:"I love that this feels like Black Swan by way of Waiting for Guffman.", t:"Обожаю, что это ощущается как «Чёрный лебедь», пропущенный через «В ожидании Гаффмана».", a:"Alexis Gentry", s:"★★★★", u:"https://letterboxd.com/trashwire/film/the-debut-2026/", c:["exact"]},
+    {o:"i still wouldnt have said the line", t:"я бы всё равно не произнёс эту реплику.", a:"Nades", s:"★★★½", u:"https://letterboxd.com/nades/film/the-debut-2026/", c:["funny"]},
+    {o:"the dangers of going method!", t:"Опасности метод-актёрства!", a:"benaidan", s:"", u:"https://letterboxd.com/benaidan/film/the-debut-2026/", c:["funny","exact"]},
+    {o:"Mona has felt the triumphs and defeats, the epic highs and lows of community theater…..", t:"Мона познала триумфы и поражения, эпические взлёты и падения любительского театра…..", a:"Zay", s:"★★★★★", u:"https://letterboxd.com/_iiissaiah/film/the-debut-2026/", c:["exact"]},
+    {o:"Jesse is slowly becoming our Woody Allen? (Let’s hope without the cancelation part)", t:"Джесси постепенно становится нашим Вуди Алленом? (Надеюсь, без части с отменой).", a:"ani slon", s:"★★★½", u:"https://letterboxd.com/anitaslonim/film/the-debut-2026/", c:["funny","critical"]},
+    {o:"I wish he'd been a little bolder with the ending", t:"Хотелось бы, чтобы с финалом он был чуть смелее.", a:"JackFolla", s:"★★★★", u:"https://letterboxd.com/jackfolla/film/the-debut-2026/", c:["critical"]},
+    {o:"Does a terrific job of subverting the movie you think you're getting, and the movie you think you're getting after that.", t:"Отлично подрывает сначала тот фильм, который ты ожидаешь, а потом и тот, который ожидаешь после этого.", a:"matt lynch", s:"★★★", u:"https://letterboxd.com/colonelmortimer/film/the-debut-2026/", c:["exact"]},
+    {o:"They turned Julianne Moore in Liza Minnelli", t:"Они превратили Джулианну Мур в Лайзу Миннелли.", a:"_modino", s:"★★½", u:"https://letterboxd.com/_modino/film/the-debut-2026/", c:["critical"]},
+    {o:"very funny, Eisenberg does a good job managing the Simpsons/Barry/Whiplash setup", t:"Очень смешно; Айзенберг хорошо управляется с конструкцией «Симпсоны / Барри / Одержимость».", a:"coffee", s:"★★★½", u:"https://letterboxd.com/coffeevirus/film/the-debut-2026/", c:["exact"]},
+    {o:"Came in with an open heart, ready to be charmed, but unfortunately found this unbearable.", t:"Пришёл с открытым сердцем, готовый очароваться, но, к сожалению, нашёл это невыносимым.", a:"KYK", s:"★★", u:"https://letterboxd.com/kristenyoonsoo/film/the-debut-2026/", c:["critical"]},
+    {o:"randomly so mean.", t:"Просто вдруг такой злой.", a:"Sam B", s:"", u:"https://letterboxd.com/jockrivette/film/the-debut-2026/", c:["critical"]},
+    {o:"Weird tone to this, like Eisenberg can't decide if he's making a satire or not.", t:"Странный тон, будто Айзенберг не может решить, снимает он сатиру или нет.", a:"shadowtodd", s:"★★★½", u:"https://letterboxd.com/shadowtodd/film/the-debut-2026/", c:["critical","exact"]},
+    {o:"Moore and Giamatti are excellent, but it never really feels like anyone has another level to go to", t:"Мур и Джаматти превосходны, но не чувствуется, что кому-то есть куда выйти на следующий уровень.", a:"Ryan", s:"★★★★", u:"https://letterboxd.com/superrg/film/the-debut-2026/", c:["critical"]},
+    {o:"elle a une voix à la Bernadette Peters, c’est fou", t:"У неё голос как у Бернадette Питерс, это безумие.", a:"Agathe", s:"★★★★", u:"https://letterboxd.com/gounetti/film/the-debut-2026/", c:["exact"], lang:"fr", n:"Оригинал по-французски."},
+    {o:"la meilleure performance de l’année et de loinnn", t:"Лучшая актёрская работа года, и с большим отрывом.", a:"alicebvnnn", s:"★★★★½", u:"https://letterboxd.com/alicebvnnn/film/the-debut-2026/", c:["exact"], lang:"fr", n:"Оригинал по-французски."}
+  ];
+
+  var list = document.getElementById("qlist");
+  var count = document.getElementById("qcount");
+  var empty = document.getElementById("qempty");
+  var search = document.getElementById("qsearch");
+  var filterButtons = Array.prototype.slice.call(document.querySelectorAll(".filters button"));
+  var activeFilter = "all";
+
+  function el(tag, cls, text){
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  function plural(n){
+    var d = n % 10, h = n % 100;
+    if (d === 1 && h !== 11) return "цитата";
+    if (d >= 2 && d <= 4 && (h < 12 || h > 14)) return "цитаты";
+    return "цитат";
+  }
+
+  function render(){
+    var q = search.value.trim().toLowerCase();
+    var shown = QUOTES.filter(function(item){
+      if (activeFilter !== "all" && item.c.indexOf(activeFilter) === -1) return false;
+      if (!q) return true;
+      var hay = (item.o + " " + item.t + " " + item.a + " " + (item.n || "")).toLowerCase();
+      return q.split(/\s+/).every(function(word){ return hay.indexOf(word) !== -1; });
+    });
+
+    list.innerHTML = "";
+    shown.forEach(function(item){
+      var card = el("article", "q");
+      var tags = el("div", "tags");
+      item.c.forEach(function(c){ tags.appendChild(el("span", "tag", LABELS[c])); });
+      card.appendChild(tags);
+
+      var orig = el("p", "orig", "“" + item.o + "”");
+      orig.setAttribute("lang", item.lang || "en");
+      card.appendChild(orig);
+      card.appendChild(el("p", "tr", "«" + item.t + "»"));
+      if (item.n) card.appendChild(el("p", "remark", item.n));
+
+      var meta = el("div", "meta");
+      meta.appendChild(el("span", "author", item.a));
+      meta.appendChild(el("span", item.s ? "stars" : "norating", item.s || "без оценки"));
+      var link = el("a", null, "Ревью ↗");
+      link.href = item.u;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.setAttribute("aria-label", "Ревью " + item.a + " на Letterboxd");
+      meta.appendChild(link);
+      card.appendChild(meta);
+      list.appendChild(card);
+    });
+
+    empty.hidden = shown.length !== 0;
+    count.textContent = shown.length === QUOTES.length
+      ? "Всего: " + shown.length + " " + plural(shown.length)
+      : "Показано: " + shown.length + " " + plural(shown.length) + " из " + QUOTES.length;
+  }
+
+  filterButtons.forEach(function(b){
+    b.addEventListener("click", function(){
+      activeFilter = b.getAttribute("data-filter");
+      filterButtons.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      render();
+    });
+  });
+  search.addEventListener("input", render);
+  document.getElementById("qreset").addEventListener("click", function(){
+    search.value = "";
+    activeFilter = "all";
+    filterButtons.forEach(function(x){ x.setAttribute("aria-pressed", x.getAttribute("data-filter") === "all" ? "true" : "false"); });
+    render();
+    search.focus();
+  });
+
+  render();
+})();
+</script>
+<script>
+(function(){
+  "use strict";
+  var deferredPrompt = null;
+  var button = document.getElementById("install-app");
+  var status = document.getElementById("install-status");
+  window.addEventListener("beforeinstallprompt", function(event){
+    event.preventDefault();
+    deferredPrompt = event;
+    if (button) button.hidden = false;
+  });
+  if (button) button.addEventListener("click", function(){
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    deferredPrompt.userChoice.then(function(choice){
+      if (choice.outcome === "accepted" && status) status.textContent = "Приложение устанавливается.";
+      deferredPrompt = null;
+      button.hidden = true;
+    });
+  });
+  window.addEventListener("appinstalled", function(){
+    deferredPrompt = null;
+    if (button) button.hidden = true;
+    if (status) status.textContent = "The Debut установлено.";
+  });
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function(){
+      navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(function(){});
+    });
+  }
+})();
+</script>
+</body>
+</html>
